@@ -7,7 +7,7 @@
       <ul>
         <li><a href="https://github.com/LegdayDev/FMS/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0">⚒️사용 기술</a></li>
         <li>📃구현 기능</li>
-        <li>📷실행 화면</li>
+        <li><a href="https://github.com/LegdayDev/FMS/wiki/%EC%8B%A4%ED%96%89-%ED%99%94%EB%A9%B4">📷실행 화면</a></li>
       </ul>
   </details>
 <h3>
