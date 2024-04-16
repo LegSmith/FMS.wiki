@@ -6,7 +6,7 @@
     <summary><a href="https://github.com/LegdayDev/FMS/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85">💻프로젝트 설명</a</summary>      
       <ul>
         <li><a href="https://github.com/LegdayDev/FMS/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0">⚒️사용 기술</a></li>
-        <li>📃구현 기능</li>
+        <li><a href="https://github.com/LegdayDev/FMS/wiki/%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%8A%A5">📃구현 기능</a></li>
         <li><a href="https://github.com/LegdayDev/FMS/wiki/%EC%8B%A4%ED%96%89-%ED%99%94%EB%A9%B4">📷실행 화면</a></li>
       </ul>
   </details>
