@@ -14,6 +14,6 @@
       </ul>
   </details>
 <h3>
-<h3><a href="https://github.com/LegdayDev/FMS/wiki/%EB%B3%B4%EC%99%84%ED%95%B4%EC%95%BC-%EB%B6%80%EB%B6%84">📝 보완할 점</a></h3>
+<h3><a href="https://github.com/LegdayDev/FMS/wiki/%EB%B3%B4%EC%99%84%ED%95%A0-%EC%A0%90">📝 보완할 점</a></h3>
 
 
